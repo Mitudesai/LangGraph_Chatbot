@@ -25,9 +25,6 @@ client = MultiServerMCPClient(
         "weather": {
             "url": "https://cuddly-white-firefly.fastmcp.app/mcp",
             "transport": "streamable_http",
-            "headers": {
-                "Authorization": "Bearer 0cfa96a2d6ef7b3d9fc92f1659e408dfb8da5201e0f0e96fd45f27ce3611d88a"
-            }
         }
     }
 )
